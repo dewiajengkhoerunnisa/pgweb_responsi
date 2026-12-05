@@ -6,14 +6,14 @@
 
 Pantai, pura, museum, taman rekreasi, sampai titik terbaik melihat matahari terbenam, semuanya dalam satu peta interaktif.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?logo=bootstrap&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![GeoServer](https://img.shields.io/badge/GeoServer_WMS-2F6E8E)
-![ArcGIS Pro](https://img.shields.io/badge/ArcGIS_Pro-2C7AC3)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?logo=bootstrap&logoColor=white)](https://getbootstrap.com)
+[![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)](https://leafletjs.com)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com)
+[![GeoServer](https://img.shields.io/badge/GeoServer_WMS-2F6E8E)](https://geoserver.org)
+[![ArcGIS Pro](https://img.shields.io/badge/ArcGIS_Pro-2C7AC3)](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview)
 
 <br>
 
@@ -75,7 +75,7 @@ Produk ini dibuat sebagai project akhir responsi **Praktikum Pemrograman Geospas
 |---|---|
 | Tampilan | HTML5, CSS3, Bootstrap 5.3, font Fraunces dan Plus Jakarta Sans |
 | Peta | Leaflet JS 1.9.4 |
-| Plugin Leaflet | `Leaflet.markercluster`, `Leaflet-MiniMap`, `Leaflet.fullscreen`, `Leaflet.heat` |
+| Plugin Leaflet | [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster), [Leaflet-MiniMap](https://github.com/Norkart/Leaflet-MiniMap), [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen), [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat) |
 | Basis data | MySQL (phpMyAdmin) |
 | Server | Apache dan PHP (XAMPP) |
 | Layanan peta | GeoServer (WMS) |
