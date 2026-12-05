@@ -1,0 +1,180 @@
+:root {
+    --teal: #12403c;
+    --teal-soft: #1d5c55;
+    --sand: #f7ecd9;
+    --cream: #fffaf1;
+    --coral: #e8590c;
+    --coral-dark: #c94a07;
+    --gold: #f2b33d;
+    --ink: #1f2a2e;
+    --muted: #6b7a7e;
+    --line: #eadfcc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+}
+
+h1,
+h2,
+h3,
+h4,
+.serif {
+    font-family: 'Fraunces', Georgia, serif;
+    letter-spacing: -.01em;
+    color: var(--teal);
+}
+
+/* navbar */
+.nav-be {
+    background: rgba(255, 250, 241, .82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid transparent;
+    padding: .7rem 0;
+    transition: padding .25s, box-shadow .25s, border-color .25s;
+    z-index: 2000;
+}
+
+.nav-be.scrolled {
+    padding: .35rem 0;
+    border-color: var(--line);
+    box-shadow: 0 8px 24px rgba(18, 64, 60, .1);
+}
+
+.nav-progress {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    height: 3px;
+    width: 0;
+    background: var(--coral);
+    transition: width .1s linear;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.3rem;
+    color: var(--teal);
+    text-decoration: none;
+}
+
+.brand b {
+    color: var(--coral);
+    font-weight: 700;
+}
+
+.brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+    background: var(--coral);
+    display: grid;
+    place-items: center;
+    transition: transform .3s;
+}
+
+.brand:hover .brand-mark {
+    transform: rotate(-12deg) scale(1.08);
+}
+
+.nav-be .nav-link {
+    position: relative;
+    font-weight: 600;
+    color: var(--teal);
+    padding: .5rem .95rem;
+}
+
+.nav-be .nav-link::after {
+    content: "";
+    position: absolute;
+    left: .95rem;
+    right: .95rem;
+    bottom: .2rem;
+    height: 2px;
+    background: var(--coral);
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .25s;
+}
+
+.nav-be .nav-link:hover::after,
+.nav-be .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+.nav-be .nav-link.active {
+    color: var(--coral);
+}
+
+/* tombol */
+.btn-coral {
+    background: var(--coral);
+    color: #fff;
+    border: 0;
+    border-radius: 999px;
+    font-weight: 700;
+    padding: .6rem 1.4rem;
+    transition: transform .2s, box-shadow .2s, background .2s;
+}
+
+.btn-coral:hover {
+    background: var(--coral-dark);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(232, 89, 12, .3);
+}
+
+.btn-outline-teal {
+    border: 2px solid var(--teal);
+    color: var(--teal);
+    border-radius: 999px;
+    font-weight: 700;
+    padding: .55rem 1.4rem;
+    transition: background .2s, color .2s, transform .2s;
+}
+
+.btn-outline-teal:hover {
+    background: var(--teal);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* footer */
+.site-footer {
+    background: var(--teal);
+    color: #e6efec;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0 0 .25rem;
+    font-weight: 600;
+}
+
+.site-footer small {
+    color: #a9c2bd;
+}
+
+/* muncul pelan saat di-scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.reveal.in {
+    opacity: 1;
+    transform: none;
+}
