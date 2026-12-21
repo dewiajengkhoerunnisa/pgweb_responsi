@@ -1,3 +1,7 @@
+//menjalankan SELECT dan mengubah hasilnya menjadi GeoJSON,
+yaitu format yang langsung dipahami Leaflet.
+
+
 <?php
 include "koneksi.php";
 header("Content-Type: application/json; charset=utf-8");

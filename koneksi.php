@@ -1,3 +1,5 @@
+// menghubungkan ke database.
+
 <?php
 $host = "localhost";
 $user = "root";

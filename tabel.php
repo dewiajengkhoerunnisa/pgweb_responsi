@@ -1,6 +1,9 @@
 <?php
 include "koneksi.php";
 
+// membaca database langsung dengan PHP dan
+// menampilkan barisnya dalam tabel. Tampilannya memakai Bootstrap.
+
 // titik dengan koordinat 0 dianggap data kosong
 $hasil = mysqli_query($conn, "SELECT * FROM wisata WHERE lon <> 0 AND lat <> 0 ORDER BY nama");
 
